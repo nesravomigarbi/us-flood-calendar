@@ -36,14 +36,15 @@ FROM read_csv_auto('events.csv')
 WHERE area_id IN ('TX-085', 'TX-121');
 ```
 
-With Python 3.10 or later, the same result is available as JSON without signing up.
+With Python 3.10 or later, the same result is available as JSON without signing up. Set a descriptive `User-Agent` for your application. Cloudflare may return HTTP 403 (error 1010) for the default Python client.
 
 ```python
 import json
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 
 url = "https://waterdamagerestorationplanotexas.com/api/v1/plano.json"
-with urlopen(url, timeout=15) as response:
+request = Request(url, headers={"User-Agent": "DryScout-Example/1.0"})
+with urlopen(request, timeout=15) as response:
     calendar = json.load(response)
 print(calendar["totals"])
 assert calendar["totals"]["start_dates"] == 40
