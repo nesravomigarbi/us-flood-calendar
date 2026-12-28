@@ -1,0 +1,11 @@
+year,archive_url,sha256,reports
+2016,https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2016_c20261119.csv.gz,dfbc09a108a6b25e6bd70439521ad908337c6a93d8f0dd90f19bf9d233e38817,5289
+2017,https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2017_c20261119.csv.gz,d52889d1a7c2d7ed735b8cd9822ea5799b7de1b16e3c32b2afdc32ecc0e8ff74,6134
+2018,https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2018_c20261119.csv.gz,a78e6af4c2d1d611668ba91a184ada57bc0bd3198a85e7401ce483069105fca4,9202
+2019,https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2019_c20261119.csv.gz,35ae6ee519ff19e057ada1f55e42e3e86a7faaeebee3e48390c82a36f639f939,9033
+2020,https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2020_c20261119.csv.gz,7f154656d057a24e37fb4d67d1825b5ba6357387fa0b8057e0cc9e2335647738,6273
+2021,https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2021_c20261119.csv.gz,152e89ea4fae613ebe7a572451fc147da4f996d4956118f6d5b9f5044d6b06c8,6828
+2022,https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2022_c20261119.csv.gz,9dc456141499b46593c2598c05cf95bf4d4c19d24066368aacff61005bb2bdd1,5058
+2023,https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2023_c20261119.csv.gz,731b7c9e73900a815f0352f65c469903976f1c971614963eb5cd37196d0b47a4,6471
+2024,https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2024_c20261119.csv.gz,c8cd847ae2e0feaf6966b531e2d221cc0649f76393953ca3ba2d1443ff7a1cfb,7133
+2025,https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2025_c20261119.csv.gz,dfa4627401446932774886035c4921f339ca74fe69d505bed319751553d739b9,8120

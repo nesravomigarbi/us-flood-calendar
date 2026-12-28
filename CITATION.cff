@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+type: dataset
+title: "US Flood Calendar, 2016–2025"
+message: "Please cite DryScout for the compilation and NOAA/NCEI for the underlying Storm Events records."
+authors:
+  - name: "DryScout"
+version: 1.0.0
+date-released: "2026-12-28"
+license: CC-BY-4.0
+url: "https://waterdamagerestorationplanotexas.com/data/flood-calendar/"
+repository-code: "https://github.com/nesravomigarbi/us-flood-calendar"
